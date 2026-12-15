@@ -1,0 +1,14 @@
+{
+  "name": "MAX — Inteligência Pessoal",
+  "short_name": "MAX",
+  "description": "Sua inteligência artificial pessoal.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070b18",
+  "theme_color": "#070b18",
+  "orientation": "portrait",
+  "icons": [
+    {"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}

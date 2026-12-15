@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b18">
+<meta name="description" content="MAX — sua inteligência artificial pessoal.">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+<title>MAX — Inteligência Pessoal</title>
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">M</div><div><div class="brand-name">MAX</div><div class="brand-sub">INTELIGÊNCIA PESSOAL</div></div></div>
+    <div class="status"><i></i><span id="statusText">Pronto</span></div>
+  </header>
+  <main>
+    <section class="hero" id="hero">
+      <div class="orb-wrap"><div class="orb"><div class="orb-core"></div><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span></div></div>
+      <p class="eyebrow">SISTEMA ONLINE</p>
+      <h1>Olá. Eu sou <span>MAX</span>.</h1>
+      <p class="hero-copy">Sua inteligência artificial pessoal.<br>Como posso ajudar agora?</p>
+      <div class="quick-actions">
+        <button class="suggestion" data-prompt="Ajude-me a organizar meu dia.">✦ Organizar meu dia</button>
+        <button class="suggestion" data-prompt="Explique algo difícil de um jeito simples.">◈ Aprender algo</button>
+        <button class="suggestion" data-prompt="Quero criar um plano para alcançar um objetivo.">⌁ Criar um plano</button>
+      </div>
+    </section>
+    <section class="chat" aria-live="polite">
+      <div id="messages" class="messages"></div>
+      <div id="typing" class="typing hidden"><span></span><span></span><span></span> MAX está pensando</div>
+    </section>
+  </main>
+  <footer class="composer-wrap">
+    <div class="composer">
+      <button id="micBtn" class="icon-btn" aria-label="Falar com MAX" title="Falar"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg></button>
+      <textarea id="prompt" rows="1" placeholder="Converse com MAX..." aria-label="Mensagem"></textarea>
+      <button id="sendBtn" class="send-btn" aria-label="Enviar mensagem"><svg viewBox="0 0 24 24"><path d="m4 4 16 8-16 8 3-8-3-8Zm3 8h13"/></svg></button>
+    </div>
+    <div class="footer-tools"><span id="voiceStatus">Voz pronta</span><button id="clearBtn">Limpar conversa</button><button id="installBtn" class="install hidden">Instalar MAX</button></div>
+    <p class="disclaimer">MAX pode cometer erros. Confira informações importantes.</p>
+  </footer>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>
